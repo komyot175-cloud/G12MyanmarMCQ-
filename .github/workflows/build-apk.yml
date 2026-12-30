@@ -23,7 +23,7 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - uses: android-actions/setup-android@v3
+        
 
       - name: Download Offline Burmese & English OCR Data
         run: |
