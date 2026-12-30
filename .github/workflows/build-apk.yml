@@ -17,12 +17,12 @@ jobs:
           unzip -o "G12MyanmarMCQ_v3*.zip" -d /tmp/proj
           cp -r /tmp/proj/G12MyanmarMCQ_v2/* .
 
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           java-version: '17'
           distribution: 'temurin'
 
-      - uses: android-actions/setup-android@v3
+      - uses: android-actions/setup-android@v4
 
       - name: Download Offline Burmese (tessdata_best) & English OCR Data
         run: |
