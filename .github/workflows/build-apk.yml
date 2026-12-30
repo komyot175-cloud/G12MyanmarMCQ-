@@ -44,4 +44,3 @@ jobs:
         with:
           name: G12-Myanmar-MCQ-Offline-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-concurrency: 
